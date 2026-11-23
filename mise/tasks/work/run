@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="Run a command with work registry credentials"
+#MISE description="Run a command with work credentials, e.g. mise run work:run make build"
 #MISE depends=["work:login"]
 #MISE dir="{{cwd}}"
 set -euo pipefail
