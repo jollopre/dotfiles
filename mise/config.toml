@@ -12,6 +12,7 @@ ruby = "3.4.12"
 idiomatic_version_file_enable_tools = ["ruby"]
 # Where `mise dot add` stores new sources
 dotfiles.root = "~/dotfiles"
+task.run_auto_install = false
 
 # Homebrew (and mise itself) must already be installed; the Brewfile stays the
 # source of truth for formulae and casks. Runs first so git-crypt, gnupg and the
