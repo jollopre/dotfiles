@@ -1,16 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "model": "opusplan",
-  "effortLevel": "high",
-  "theme": "auto",
-  "editorMode": "vim",
-  "skipAutoPermissionPrompt": true,
-  "skillListingMaxDescChars": 300,
   "cleanupPeriodDays": 30,
-  "statusLine": {
-    "type": "command",
-    "command": "~/.claude/statusline.sh"
-  },
+  "skillListingMaxDescChars": 300,
   "env": {
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   },
@@ -35,9 +26,23 @@
       "Edit(~/dotfiles/work/.aliases.sh)"
     ]
   },
+  "model": "opusplan",
   "skillOverrides": {
     "artifact-design": "off",
     "artifact-diagramming": "off",
     "artifact-capabilities": "off"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
+  "effortLevel": "high",
+  "theme": "auto",
+  "editorMode": "vim",
+  "skipAutoPermissionPrompt": true,
+  "modelSettings": {
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    }
   }
 }
