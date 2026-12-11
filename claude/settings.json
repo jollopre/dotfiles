@@ -6,6 +6,11 @@
   "editorMode": "vim",
   "skipAutoPermissionPrompt": true,
   "skillListingMaxDescChars": 300,
+  "cleanupPeriodDays": 30,
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
   "env": {
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   },
@@ -20,7 +25,14 @@
       "Read(~/.docker/config.json)",
       "Read(~/.gnupg/**)",
       "Read(~/.netrc)",
-      "Read(~/.ssh/**)"
+      "Read(~/.ssh/**)",
+      "Read(~/.password-store/**)",
+      "Read(**/.git/git-crypt/**)"
+    ],
+    "ask": [
+      "Edit(~/dotfiles/work/secrets.sh)",
+      "Edit(~/dotfiles/mise/config.secrets.toml)",
+      "Edit(~/dotfiles/work/.aliases.sh)"
     ]
   },
   "skillOverrides": {
