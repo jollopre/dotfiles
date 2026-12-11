@@ -1,6 +1,9 @@
 ---
 name: summarise
 description: Summarise the content of a URL into 3-5 bullet points. Use when the user invokes /summarise <url> or asks to summarise a web page.
+model: haiku
+effort: high
+allowed-tools: WebFetch, Read
 ---
 
 # Summarise

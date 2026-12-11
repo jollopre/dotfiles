@@ -2,6 +2,7 @@
 name: conventional-commit
 description: Generate a commit message following the Conventional Commit specification based on the current git branch's changes against master or main. Use when the user invokes /conventional-commit or asks for a "conventional commit" message.
 model: haiku
+effort: high
 ---
 
 # Conventional Commit

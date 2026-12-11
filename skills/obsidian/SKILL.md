@@ -6,6 +6,8 @@ allowed-tools:
   - Bash(ls *)
   - Read
   - Edit
+model: haiku
+effort: high
 ---
 
 # Obsidian Vault

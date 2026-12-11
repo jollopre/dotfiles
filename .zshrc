@@ -9,7 +9,7 @@ export PATH="$HOME/.local/bin:$PATH"
 source ~/.aliases.sh
 
 summarize() {
-  claude -p "/summarise $*" --allowedTools 'WebFetch,Read'
+  claude -p "/summarise $*"
 }
 
 export ZSH=$HOME/.oh-my-zsh

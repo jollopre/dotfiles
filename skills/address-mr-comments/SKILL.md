@@ -9,6 +9,8 @@ allowed-tools:
   - Read
   - Edit
   - Write
+model: haiku
+effort: high
 ---
 
 # Address MR Comments
