@@ -2,6 +2,7 @@ setopt auto_cd
 cdpath=(~ ~/gitlab ~/github)
 
 export PATH="$HOME/.local/bin:$PATH"
+export EDITOR=nvim
 
 # Rancher Desktop CLI tools (docker, kubectl, nerdctl...) when installed
 [[ -d "$HOME/.rd/bin" ]] && export PATH="$HOME/.rd/bin:$PATH"
