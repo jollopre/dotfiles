@@ -3,7 +3,8 @@
   "cleanupPeriodDays": 30,
   "skillListingMaxDescChars": 300,
   "env": {
-    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
+    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
+    "CLAUDE_CODE_SUBAGENT_EFFORT": "high"
   },
   "permissions": {
     "deny": [
@@ -37,12 +38,24 @@
     "command": "~/.claude/statusline.sh"
   },
   "effortLevel": "high",
-  "theme": "auto",
-  "editorMode": "vim",
-  "skipAutoPermissionPrompt": true,
   "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
     "claude-sonnet-5-5": {
       "effortLevel": "high"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-6": {
+      "effortLevel": "high"
     }
-  }
+  },
+  "theme": "auto",
+  "editorMode": "vim",
+  "skipAutoPermissionPrompt": true
 }
